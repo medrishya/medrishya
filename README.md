@@ -3,7 +3,7 @@
 **Full-Stack Engineer | AI Engineer | RAG Developer | LLMs & Automation | 8+ Years Experience**  
 Kathmandu, Nepal · Remote-Ready (Dedicated Home Office & High-Speed Internet)
 
-Full-stack software engineer with **8+ years of experience** delivering production systems for cross-functional teams across the **US, Australia, Japan, India, Bangladesh, Colombia, and Hong Kong**. Specialized in modern web architectures, AI-driven automation, RAG pipelines, and customer communication platforms across **Logistics, HR, Fintech (Payment Gateways), Hotel Booking, and SaaS**.
+AI Engineer & Full-stack software engineer with **8+ years of experience** delivering production systems for cross-functional teams across the **US, Australia, Japan, India, Bangladesh, Colombia, and Hong Kong**. Specialized in modern web architectures, AI-driven automation, RAG pipelines, and customer communication platforms across **Logistics, HR, Fintech (Payment Gateways), Hotel Booking, and SaaS**.
 
 ---
 
