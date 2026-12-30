@@ -3,11 +3,6 @@
 **Full-Stack Engineer | AI Engineer | RAG Developer | LLMs & Automation | 8+ Years Experience**  
 Kathmandu, Nepal · Remote-Ready (Dedicated Home Office & High-Speed Internet)
 
-[![Email](https://img.shields.io/badge/Email-creatrodrishya%40gmail.com-blue?style=flat-square)](#contact)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square)](YOUR_LINKEDIN_URL)
-[![GitHub](https://img.shields.io/badge/GitHub-medrishya-181717?style=flat-square)](https://github.com/medrishya)
-[![Spotify](https://img.shields.io/badge/Spotify-Listen-1DB954?style=flat-square)](https://open.spotify.com/track/1i1pJAd0bCp0orGt8Xouq1?si=41d006573944460f)
-
 Full-stack software engineer with **8+ years of experience** delivering production systems for cross-functional teams across the **US, Australia, Japan, India, Bangladesh, Colombia, and Hong Kong**. Specialized in modern web architectures, AI-driven automation, RAG pipelines, and customer communication platforms across **Logistics, HR, Fintech (Payment Gateways), Hotel Booking, and SaaS**.
 
 ---
